@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
+// Copyright (c) 2016 Tony Kuzub. All rights reserved. Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). Distribution and reuse, in part or in any form, is strictly frowned upon; usage and permissions: 1@like.audio
 //! The M462B front panel, laid out as the VST suite maps it from the M462B photo (176 × 770, measured
 //! across from the left and down from the top): HF red, HMF amber, LMF yellow, LF green, EQ IN at the foot.
 
