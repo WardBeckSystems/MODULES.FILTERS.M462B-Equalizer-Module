@@ -25,4 +25,4 @@ cargo test --no-default-features
 **Sources.** Signal path ported from the WBS VST suite (`M462B_Parametric_EQ`); panel positions from the suite's
 layout, which follows the M462B photo (M462B.jpg).
 
-Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
+Copyright (c) 2016 Tony Kuzub, contributor and maintainer (1@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca).
