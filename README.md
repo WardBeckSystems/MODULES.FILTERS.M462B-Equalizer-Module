@@ -19,6 +19,8 @@ Ward-Beck Systems M462B, 1974|7. Wiki page: [M462B on WBSps.ca](https://wardbeck
 
 **On the WBSps forum (2006|39 - 2014|47):** [21 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [8 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1974 - M462B - EQ Module.pdf](MANUALS/1974%20-%20M462B%20-%20EQ%20Module.pdf) page 4 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
