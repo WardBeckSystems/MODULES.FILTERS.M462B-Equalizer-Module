@@ -16,5 +16,5 @@ Worldwide Shipping!
 Pair original vintage ward neck m462-b console equalizer modules, 4 band parametric, excellent shape. Real deals
 Enjoy!
 
-![M460+M462B - Input Module - 39517646 - 01.jpg](<M460+M462B - Input Module - 39517646 - 01.jpg>)
-![M460+M462B - Input Module - 39517646 - 02.jpg](<M460+M462B - Input Module - 39517646 - 02.jpg>)
+![M460+M462B - Input Module - 39517646 - 01.jpg](<39517646 - 01.jpg>)
+![M460+M462B - Input Module - 39517646 - 02.jpg](<39517646 - 02.jpg>)

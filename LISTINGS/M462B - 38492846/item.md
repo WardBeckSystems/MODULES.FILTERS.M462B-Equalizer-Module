@@ -31,5 +31,5 @@ Thanks so much for looking !&nbsp;
 
 &nbsp;
 
-![M462B - Equalizer Module - 38492846 - 01.jpg](<M462B - Equalizer Module - 38492846 - 01.jpg>)
-![M462B - Equalizer Module - 38492846 - 02.jpg](<M462B - Equalizer Module - 38492846 - 02.jpg>)
+![M462B - Equalizer Module - 38492846 - 01.jpg](<38492846 - 01.jpg>)
+![M462B - Equalizer Module - 38492846 - 02.jpg](<38492846 - 02.jpg>)

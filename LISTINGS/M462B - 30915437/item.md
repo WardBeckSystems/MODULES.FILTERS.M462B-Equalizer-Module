@@ -38,7 +38,7 @@ I will include a pinout diagram
 
 Please check my other listings for additional vintage Ward Beck gear.
 
-![M462B - Equalizer Module - 30915437 - 01.jpg](<M462B - Equalizer Module - 30915437 - 01.jpg>)
-![M462B - Equalizer Module - 30915437 - 02.jpg](<M462B - Equalizer Module - 30915437 - 02.jpg>)
-![M462B - Equalizer Module - 30915437 - 03.jpg](<M462B - Equalizer Module - 30915437 - 03.jpg>)
-![M462B - Equalizer Module - 30915437 - 04.jpg](<M462B - Equalizer Module - 30915437 - 04.jpg>)
+![M462B - Equalizer Module - 30915437 - 01.jpg](<30915437 - 01.jpg>)
+![M462B - Equalizer Module - 30915437 - 02.jpg](<30915437 - 02.jpg>)
+![M462B - Equalizer Module - 30915437 - 03.jpg](<30915437 - 03.jpg>)
+![M462B - Equalizer Module - 30915437 - 04.jpg](<30915437 - 04.jpg>)

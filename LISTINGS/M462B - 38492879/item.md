@@ -1,13 +1,13 @@
-# M462B - Equalizer Module - 38492907
+# M462B - Equalizer Module - 38492879
 
-**SOLD** · $89 · 2021|54-01-25 · Idaho Falls, ID, United States
+**SOLD** · $89 · 2021|54-01-26 · Idaho Falls, ID, United States
 
 _Ward Beck WBS Model 462B 4 Band Full Parametric Equalizer Module- UNTESTED SOLD AS IS Read Listing_
 
-- Item: 38492907
+- Item: 38492879
 - Seen on: Reverb
 - Condition: Non Functioning
-- Link: https://reverb.com/item/38492907-ward-beck-wbs-model-462b-4-band-full-parametric-equalizer-module-untested-sold-as-is-read-listing
+- Link: https://reverb.com/item/38492879-ward-beck-wbs-model-462b-4-band-full-parametric-equalizer-module-untested-sold-as-is-read-listing
 
 ## Description
 
@@ -17,7 +17,7 @@ Accessible Vintage..Great Service, Great Gear
 
 This is our "Clean out the studio closet sale" ! 
 
-We have #4 of 5 total Ward Beck Systems Model 462B 4 band full parametric equalizer module. This is what we have remaining, selling the other couple  of dozen we have had over time. We have closed down operations.
+We have #2 of 5 total Ward Beck Systems Model 462B 4 band full parametric equalizer module. This is what we have remaining, selling the other couple  of dozen we have had over time. We have closed down operations.
 
 These are in good to very good cosmetic condition. They are USED, we have no ability to test these. They are listed as NON FUNCTIONING. We cannot confirm nor deny this, so, they are being SOLD AS IS, NO RETURNS and are priced accordingly. 
 
@@ -31,5 +31,5 @@ Thanks so much for looking !
 
 &nbsp;
 
-![M462B - Equalizer Module - 38492907 - 01.jpg](<M462B - Equalizer Module - 38492907 - 01.jpg>)
-![M462B - Equalizer Module - 38492907 - 02.jpg](<M462B - Equalizer Module - 38492907 - 02.jpg>)
+![M462B - Equalizer Module - 38492879 - 01.jpg](<38492879 - 01.jpg>)
+![M462B - Equalizer Module - 38492879 - 02.jpg](<38492879 - 02.jpg>)

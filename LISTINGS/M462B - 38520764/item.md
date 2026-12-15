@@ -38,5 +38,5 @@ Please feel free to contact us should you have any questions and or need additio
 
 Thanks so much for looking !
 
-![M462B - Equalizer Module - 38520764 - 01.jpg](<M462B - Equalizer Module - 38520764 - 01.jpg>)
-![M462B - Equalizer Module - 38520764 - 02.jpg](<M462B - Equalizer Module - 38520764 - 02.jpg>)
+![M462B - Equalizer Module - 38520764 - 01.jpg](<38520764 - 01.jpg>)
+![M462B - Equalizer Module - 38520764 - 02.jpg](<38520764 - 02.jpg>)
