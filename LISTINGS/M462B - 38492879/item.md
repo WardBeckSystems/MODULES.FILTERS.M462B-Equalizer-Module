@@ -1,6 +1,6 @@
 # M462B - Equalizer Module - 38492879
 
-**SOLD** · $89 · 2021|54-01-26 · Idaho Falls, ID, United States
+**SOLD** · $89 · 2021|54-01-25 · Idaho Falls, ID, United States
 
 _Ward Beck WBS Model 462B 4 Band Full Parametric Equalizer Module- UNTESTED SOLD AS IS Read Listing_
 
