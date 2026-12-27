@@ -7,6 +7,11 @@ Manual: [MANUAL.md](MANUAL.md) — the panel, every control, signal flow.
 
 **Download** the VST3 / CLAP for Windows, macOS and Linux from this repo's [releases](https://github.com/WardBeckSystems/MODULES.FILTERS.M462B-Equalizer-Module/releases/latest). All Ward-Beck plugins: [Ward-Beck Plugin Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core#plugins).
 
+Each running instance checks in with a Ward-Beck Audio Tap on the same computer, so that the Tap can list it: every
+30 seconds it posts to `http://127.0.0.1:8467/api/daw` the module, its name, the program that loaded it, the plugin format,
+the version and an instance identifier (process number, a counter and the start time). The request goes to this computer
+only; with no Tap running it is ignored. This is not in the 26.12.22 release.
+
 | Band | Frequency | Gain | Q |
 |---|---|---|---|
 | HF (red) | 3 … 16 kHz shelf | ±14 dB | |
