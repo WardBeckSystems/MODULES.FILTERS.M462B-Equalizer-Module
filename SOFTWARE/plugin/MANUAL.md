@@ -79,6 +79,11 @@ crate, id `M462B`. The Tap's `/api/inserts` and the XTM's FILTERS rack (two M462
 name: `eq_in`, `lf_hz`, `lf_gain_db`, `lmf_hz`, `lmf_q`, `lmf_gain_db`, `hmf_hz`, `hmf_q`, `hmf_gain_db`, `hf_hz`,
 `hf_gain_db`, each checked against the panel's range. Switching the insert off bypasses it. It has no meters.
 
+Each running instance checks in with a Ward-Beck Audio Tap on the same computer, so that the Tap can list it: every
+30 seconds it posts to `http://127.0.0.1:8467/api/daw` the module, its name, the program that loaded it, the plugin format,
+the version and an instance identifier (process number, a counter and the start time). The request goes to this computer
+only; with no Tap running it is ignored. This is not in the 26.12.22 release.
+
 ## Specifications
 
 | | |
