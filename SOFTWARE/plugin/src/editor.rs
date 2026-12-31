@@ -24,17 +24,17 @@ impl Wiring for Wired<'_> {
     fn bind(&self, key: &str) -> Option<Bind> {
         let p = self.p;
         Some(match key {
-            "eq_in" => Bind::param(&p.eq_in),
-            "lf_hz" => Bind::param(&p.lf_hz),
-            "lmf_hz" => Bind::param(&p.lmf_hz),
-            "hmf_hz" => Bind::param(&p.hmf_hz),
-            "hf_hz" => Bind::param(&p.hf_hz),
-            "lf_gain_db" => Bind::param(&p.lf_gain),
-            "lmf_gain_db" => Bind::param(&p.lmf_gain),
-            "hmf_gain_db" => Bind::param(&p.hmf_gain),
-            "hf_gain_db" => Bind::param(&p.hf_gain),
-            "lmf_q" => Bind::param(&p.lmf_q),
-            "hmf_q" => Bind::param(&p.hmf_q),
+            "eq_in" => Bind::parameter(&p.eq_in),
+            "lf_hz" => Bind::parameter(&p.lf_hz),
+            "lmf_hz" => Bind::parameter(&p.lmf_hz),
+            "hmf_hz" => Bind::parameter(&p.hmf_hz),
+            "hf_hz" => Bind::parameter(&p.hf_hz),
+            "lf_gain_db" => Bind::parameter(&p.lf_gain),
+            "lmf_gain_db" => Bind::parameter(&p.lmf_gain),
+            "hmf_gain_db" => Bind::parameter(&p.hmf_gain),
+            "hf_gain_db" => Bind::parameter(&p.hf_gain),
+            "lmf_q" => Bind::parameter(&p.lmf_q),
+            "hmf_q" => Bind::parameter(&p.hmf_q),
             _ => return None,
         })
     }
