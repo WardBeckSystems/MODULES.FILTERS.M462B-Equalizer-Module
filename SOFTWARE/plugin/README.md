@@ -3,7 +3,7 @@
 The Ward-Beck M462B Parametric EQ (1974|7) as a **VST3 / CLAP plugin** with its front panel, and as the
 DSP the **Ward-Beck Audio Tap** runs as an insert.
 
-Manual: [MANUAL.md](MANUAL.md) — the panel, every control, signal flow.
+Manual: [MANUAL.md](MANUAL.md) — the panel, every control, signal flow. Tests: [TEST.md](TEST.md).
 
 **Download** the VST3 / CLAP for Windows, macOS and Linux from this repo's [releases](https://github.com/WardBeckSystems/MODULES.FILTERS.M462B-Equalizer-Module/releases/latest). All Ward-Beck plugins: [Ward-Beck Plugin Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core#plugins).
 
@@ -24,7 +24,7 @@ EQ IN at the foot (out = straight through). The class-A output driver adds a lig
 ```bash
 cargo xtask bundle wbs-m462b --release
 cargo run --release --features standalone --bin wbs-m462b-standalone
-cargo test --no-default-features
+cargo test --locked --no-default-features    # the DSP's tests, as the release runs them (all tests: TEST.md)
 ```
 
 **Sources.** Signal path ported from the WBS VST suite (`M462B_Parametric_EQ`); panel positions from the suite's
