@@ -94,7 +94,7 @@ only; with no Tap running it is ignored. This is not in the 26.12.22 release.
 | Parameters | 11 (4 frequency, 4 gain, 2 Q, EQ IN) |
 | Smoothing | none: coefficients change at the start of the next block |
 | Formats | VST3, CLAP, standalone |
-| Version | 26.12.7 |
+| Version | 26.12.30 |
 
 ## Troubleshooting
 
