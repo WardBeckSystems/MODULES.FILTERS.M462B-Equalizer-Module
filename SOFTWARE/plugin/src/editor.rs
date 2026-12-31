@@ -1,5 +1,5 @@
 // Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca).
-//! The M462B front panel: the module's face as the XTM draws it (face.json, written by the XTM's
+//! The M462B front panel: the module's face as the XTM (Ward-Beck XTM console) draws it (face.json, written by the XTM's
 //! tools/plugin-faces.mjs from Filters.WBSps.ca/web/M462B.ts), its keys and knobs on this plugin's parameters.
 
 use crate::plugin::{Params462B};
@@ -12,29 +12,29 @@ use wbs_panel::{Bind, Rack, Wiring};
 static RACK: LazyLock<Rack> = LazyLock::new(|| Rack::new(include_str!("../face.json")));
 
 pub fn default_state() -> Arc<EguiState> {
-    let (w, h) = RACK.size(1.5);
-    EguiState::from_size(w, h)
+    let (width, height) = RACK.size(1.5);
+    EguiState::from_size(width, height)
 }
 
 struct Wired<'a> {
-    p: &'a Params462B,
+    parameters: &'a Params462B,
 }
 
 impl Wiring for Wired<'_> {
     fn bind(&self, key: &str) -> Option<Bind> {
-        let p = self.p;
+        let parameters = self.parameters;
         Some(match key {
-            "eq_in" => Bind::parameter(&p.eq_in),
-            "lf_hz" => Bind::parameter(&p.lf_hz),
-            "lmf_hz" => Bind::parameter(&p.lmf_hz),
-            "hmf_hz" => Bind::parameter(&p.hmf_hz),
-            "hf_hz" => Bind::parameter(&p.hf_hz),
-            "lf_gain_db" => Bind::parameter(&p.lf_gain),
-            "lmf_gain_db" => Bind::parameter(&p.lmf_gain),
-            "hmf_gain_db" => Bind::parameter(&p.hmf_gain),
-            "hf_gain_db" => Bind::parameter(&p.hf_gain),
-            "lmf_q" => Bind::parameter(&p.lmf_q),
-            "hmf_q" => Bind::parameter(&p.hmf_q),
+            "eq_in" => Bind::parameter(&parameters.equalizer_in),
+            "lf_hz" => Bind::parameter(&parameters.low_frequency),
+            "lmf_hz" => Bind::parameter(&parameters.low_mid_frequency),
+            "hmf_hz" => Bind::parameter(&parameters.high_mid_frequency),
+            "hf_hz" => Bind::parameter(&parameters.high_frequency),
+            "lf_gain_db" => Bind::parameter(&parameters.low_gain),
+            "lmf_gain_db" => Bind::parameter(&parameters.low_mid_gain),
+            "hmf_gain_db" => Bind::parameter(&parameters.high_mid_gain),
+            "hf_gain_db" => Bind::parameter(&parameters.high_gain),
+            "lmf_q" => Bind::parameter(&parameters.low_mid_quality_factor),
+            "hmf_q" => Bind::parameter(&parameters.high_mid_quality_factor),
             _ => return None,
         })
     }
@@ -46,11 +46,11 @@ impl Wiring for Wired<'_> {
 }
 
 pub fn create(params: Arc<Params462B>) -> Option<Box<dyn Editor>> {
-    create_egui_editor(params.editor_state.clone(), (), |ctx, _| wbs_panel::setup(ctx), move |ctx, setter, _| {
-        egui::CentralPanel::default().frame(Frame::NONE).show(ctx, |ui| {
-            RACK.show(ui, setter, &Wired { p: &params });
+    create_egui_editor(params.editor_state.clone(), (), |context, _| wbs_panel::setup(context), move |context, setter, _| {
+        egui::CentralPanel::default().frame(Frame::NONE).show(context, |ui| {
+            RACK.show(ui, setter, &Wired { parameters: &params });
         });
-        ctx.request_repaint_after(std::time::Duration::from_millis(33));
+        context.request_repaint_after(std::time::Duration::from_millis(33));
     })
 }
 
@@ -61,10 +61,10 @@ mod tests {
     /// Every knob and key of the face turns one of this plugin's parameters.
     #[test]
     fn the_face_is_wired() {
-        let p = Params462B::default();
-        let w = Wired { p: &p };
-        for k in RACK.faces[0].keys() {
-            assert!(w.bind(k).is_some(), "{k} has no parameter");
+        let parameters = Params462B::default();
+        let wiring = Wired { parameters: &parameters };
+        for key in RACK.faces[0].keys() {
+            assert!(wiring.bind(key).is_some(), "{key} has no parameter");
         }
     }
 }
